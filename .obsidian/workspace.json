@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "116e43ec1dbb2d8e",
+    "type": "split",
+    "children": [
+      {
+        "id": "6cfe7c7f2446b8a9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2f84f7a30859f897",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Определения/Объект информатизации.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Объект информатизации"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3c33d4b1af44035a",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f01e2f4f2a3844e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "291533a1278e86d9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "201d7524795aab0c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "9a56b2118f83b3f3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 358.5
+  },
+  "right": {
+    "id": "a276aadff48e6f13",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b40a4131dfcb3ba",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6ec39a39620b049a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Определения/Объект информатизации.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Объект информатизации"
+            }
+          },
+          {
+            "id": "30f473ba647ee30e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "eb10a7416217f0b4",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "ee7dcc3332dd0f50",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Определения/Вредоносная программа.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Вредоносная программа"
+            }
+          }
+        ]
+      },
+      {
+        "id": "39a8f091613192eb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a8d2e294487a069c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Определения/Объект информатизации.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для Объект информатизации"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 294.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "2f84f7a30859f897",
+  "lastOpenFiles": [
+    "0.base",
+    "Определения/Вредоносная программа.md",
+    "Определения/Оценка риска.md",
+    "Определения/Вирус (компьютерный).md",
+    "Определения/Защищаемая информационная система.md",
+    "Определения/Вирус (компьютерный, программный).md",
+    "Определения/Цель.md",
+    "Определения/Обеспечение непрерывности информационной безопасности (information security continuity).md",
+    "Определения/Мера обеспечения ИБ (control).md",
+    "Определения/Индикатор (indicator).md",
+    "Определения/Вспомогательные технические средства и системы.md",
+    "Определения/Безопасность информации.md",
+    "Определения/Аутсорсинг.md",
+    "Определения/Аутентификация отправителя данных.md",
+    "Определения/Аутентификация.md",
+    "Определения/Автоматизированная система управления.md",
+    "Определения/Автоматизированная система.md",
+    "Определения/Автоматизированная обработка персональных данных.md",
+    "Определения/Абонентский пункт.md",
+    "Определения/Абонент Сети.md",
+    "Определения/Угроза (безопасности информации).md",
+    "Определения/Модель угроз (безопасности информации).md",
+    "Определения/Источник угрозы безопасности информации.md",
+    "Определения/Угрозы безопасности персональных данных.md",
+    "Определения/Уязвимость.md",
+    "Определения/Уязвимость (информационной системы).md",
+    "Нормативная база/Закон РФ от 21.07.93 N 5485-I О государственной тайне.pdf",
+    "Нормативная база/Базовая модель угроз безопасности персональных данных при их обработке в информационных системах.pdf",
+    "Нормативная база/Федеральный закон от 27.07.2006 N 149-ФЗ Об информации, информационных технологиях и о защите.pdf",
+    "Нормативная база/Закон РФ от 21.07.93 N 5485-I О государственной тайне.rtf",
+    "Нормативная база/Федеральный закон от 27.07.2006 N 152-ФЗ О персональных данных.rtf",
+    "Нормативная база/Федеральный закон от 27.07.2006 N 152-ФЗ О персональных данных.pdf",
+    "Нормативная база/Методический документ. Методика оценки угроз безопасности информации (утв. ФСТЭК РФ 05.02.2021).rtf",
+    "Нормативная база/Методический документ. Методика оценки угроз безопасности информации (утв. ФСТЭК РФ 05.02.2021).pdf",
+    "Нормативная база/Защита информации. Основные термины и определения. ГОСТ р 50922-2006 (утв. Приказом.rtf"
+  ]
+}

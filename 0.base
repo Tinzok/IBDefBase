@@ -1,0 +1,44 @@
+properties:
+  file.basename:
+    displayName: Термин
+  file.tags:
+    displayName: Теги
+views:
+  - type: table
+    name: Таблица
+    filters:
+      and:
+        - file.inFolder("Определения")
+    order:
+      - file.name
+      - Сокращение
+      - Англ.
+      - file.tags
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: Сокращение
+        direction: DESC
+      - property: file.tags
+        direction: ASC
+      - property: Англ.
+        direction: DESC
+      - property: file.basename
+        direction: ASC
+      - property: file.folder
+        direction: ASC
+    columnSize:
+      file.name: 479
+  - type: list
+    name: представление
+    order:
+      - Сокращение
+      - file.name
+    markers: number
+    indentProperties: false
+  - type: cards
+    name: представление 2
+    image: note.tags
+    cardSize: 200
+    imageFit: contain
+    imageAspectRatio: 0.45
